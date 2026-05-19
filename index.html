@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Página de críticas y reseñas de videojuegos.">
+    <title>Zona Gamer - Críticas de Juegos</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #121212;
+            color: #f1f1f1;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #1f1f1f;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            color: #00d9ff;
+        }
+
+        nav {
+            margin-top: 10px;
+        }
+
+        nav a {
+            color: #ffffff;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #00d9ff;
+        }
+
+        main {
+            width: 90%;
+            max-width: 1000px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        article {
+            background-color: #1e1e1e;
+            margin-bottom: 20px;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        article h2 {
+            color: #00d9ff;
+        }
+
+        .puntuacion {
+            font-size: 1.2em;
+            font-weight: bold;
+            color: #ffd700;
+        }
+
+        footer {
+            background-color: #1f1f1f;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+            font-size: 0.9em;
+        }
+
+        button {
+            background-color: #00d9ff;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        button:hover {
+            background-color: #00aacc;
+        }
+    </style>
+</head>
+
+<body>
+    <!--Maciel se encargo de preparar el body para empezar a agregar las descripciones de los juegos-->
+    <header>
+        <h1>Zona Gamer</h1>
+        <p>Las mejores críticas y reseñas de videojuegos</p>
+
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#reseñas">Reseñas</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="inicio">
+            <h2>Bienvenido</h2>
+            <!--Gaston se encargo de realizar la parte de la bienvenida y los derechos de copyright-->
+
+            <p>
+                En Zona Gamer analizamos los videojuegos más populares del momento.
+                Publicamos críticas honestas, puntuaciones detalladas y opiniones
+                sobre gráficos, jugabilidad, historia y rendimiento.
+            </p>
+            <p>
+                Esta pagina fue realizada por el grupo 5 cuyos integrantes son:
+                Amaya Maciel, Bottone Giovanni, Geremias Ismael, Diaz Joaquin, Almaras Gaston y Sotelo Leonel.
+            </p>
+        </section>
+
+        <section id="reseñas">
+            <h2>Reseñas de videojuegos</h2>
+
+            <article>
+                <h3>The Legend of Zelda: Tears of the Kingdom</h3>
+
+                <p class="puntuacion">Puntuación: 9.5/10</p>
+
+                <p>
+                    Este juego ofrece una experiencia de exploración impresionante,
+                    acompañada por una jugabilidad creativa y un mundo abierto lleno
+                    de posibilidades. La narrativa mantiene el interés del jugador
+                    desde el inicio hasta el final.
+                    <!--Este juego fue jugado y criticado por Giovanni Bottone-->
+                </p>
+
+                <p>
+                    Aunque el rendimiento puede presentar pequeñas caídas de cuadros
+                    por segundo en ciertas zonas, la experiencia general es excelente.
+                </p>
+
+                <button>Leer más</button>
+            </article>
+
+            <article>
+                <h3>Elden Ring</h3>
+
+                <p class="puntuacion">Puntuación: 9/10</p>
+
+                <p>
+                    Elden Ring combina la dificultad clásica de los juegos de FromSoftware
+                    con un enorme mundo abierto lleno de secretos, enemigos desafiantes
+                    y escenarios memorables.
+                    <!--este juego lo prove yo y la explicación seria un poco vaga pero es todo lo que puedo decir del juego sin entrar en detalles-->
+                </p>
+
+                <p>
+                    Su apartado artístico es sobresaliente y la libertad de exploración
+                    permite múltiples estilos de juego.
+                </p>
+
+                <button>Leer más</button>
+            </article>
+
+            <article>
+                <h3>Minecraft</h3>
+
+                <p class="puntuacion">Puntuación: 8.5/10</p>
+
+                <p>
+                    Minecraft continúa siendo uno de los videojuegos más influyentes
+                    de todos los tiempos gracias a su creatividad ilimitada y su
+                    enorme comunidad de jugadores.
+                </p>
+                <!--Este juego lo probamos todos los integrantes, aportando un poco de lo que entendimos al jugarlo cada uno y desde nuestra perspectiva fue muy divertido-->
+
+                <p>
+                    El juego puede parecer simple al principio, pero ofrece una gran
+                    profundidad en construcción, exploración y supervivencia.
+                </p>
+
+                <button>Leer más</button>
+            </article>
+
+        </section>
+
+        <section id="contacto">
+            <h4>Contacto</h4>
+
+            <form>
+                <label for="nombre">Nombre:</label><br>
+                <input type="text" id="nombre" name="nombre" required><br><br>
+
+                <label for="correo">Correo electrónico:</label><br>
+                <input type="email" id="correo" name="correo" required><br><br>
+
+                <label for="mensaje">Mensaje:</label><br>
+                <textarea id="mensaje" name="mensaje" rows="5" required></textarea><br><br>
+
+                <button type="submit">Enviar mensaje</button>
+            </form>
+        </section>
+
+    </main>
+
+
+    <footer>
+        <p>&copy; 2026 Zona Gamer. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
